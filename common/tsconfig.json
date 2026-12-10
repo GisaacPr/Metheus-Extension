@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "outDir": "./dist",
+        "lib": ["DOM", "DOM.Iterable", "ESNext"],
+        "target": "ESNext",
+        "module": "ESNext",
+        "jsx": "react-jsx",
+        "esModuleInterop": true,
+        "strict": true,
+        "moduleResolution": "Bundler",
+        "resolveJsonModule": true,
+
+        "skipLibCheck": true,
+        "types": ["vite/client", "jest", "node"]
+    },
+    "include": ["./src/**/*", "decs.d.ts", "vite-env.d.ts"]
+}

@@ -1,0 +1,42 @@
+/* PRIME: espejo CSS de common/theme/prime.ts (lo verifica prime.test.ts). Editar ambos a la vez. */
+:host,
+:root {
+    --prime-accent: #00f0ff;
+    --prime-accent-hover: #33f3ff;
+    --prime-accent-active: #00c0cc;
+    --prime-accent-rgb: 0, 240, 255;
+    --prime-accent-soft: rgba(0, 240, 255, 0.12);
+    --prime-accent-border: rgba(0, 240, 255, 0.35);
+    --prime-ink-light: #007a8a;
+    --prime-success-ink-light: #15803d;
+    --prime-warning-ink-light: #854d0e;
+    --prime-violet: #a855f7;
+    --prime-violet-ink-light: #7e22ce;
+    --prime-success: #39ff14;
+    --prime-learning: #fcee0a;
+    --prime-danger: #fe1038;
+    --prime-on-accent: #000000;
+    --prime-bg: #000000;
+    --prime-paper: #111111;
+    --prime-paper-light: #ffffff;
+    --prime-surface: #0a0a0a;
+    --prime-divider: #161618;
+    --prime-text: #ffffff;
+    --prime-text-secondary: #cbcbcb;
+    --prime-text-muted: #8a8a8a;
+    --prime-glass: rgba(0, 0, 0, 0.75);
+    --prime-glass-border: rgba(255, 255, 255, 0.15);
+    --prime-r-sm: 8px;
+    --prime-r-md: 12px;
+    --prime-r-lg: 16px;
+    --prime-r-xl: 24px;
+    --prime-r-full: 9999px;
+    --prime-shadow-e1: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --prime-shadow-e2: 0 4px 12px rgba(0, 0, 0, 0.5);
+    --prime-shadow-e3: 0 16px 40px rgba(0, 0, 0, 0.6);
+    --prime-glow: 0 0 0 1px rgba(0, 240, 255, 0.35), 0 0 24px rgba(0, 240, 255, 0.18);
+    --prime-t-fast: 100ms;
+    --prime-t-base: 200ms;
+    --prime-t-slow: 300ms;
+    --prime-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

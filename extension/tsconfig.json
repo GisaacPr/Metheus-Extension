@@ -1,0 +1,27 @@
+{
+    "extends": "./.wxt/tsconfig.json",
+    "compilerOptions": {
+        "lib": ["DOM", "DOM.Iterable", "ESNext"],
+        "jsx": "react-jsx",
+        "useDefineForClassFields": true,
+        "allowImportingTsExtensions": true,
+        "isolatedModules": true,
+        "moduleDetection": "force",
+        "noUnusedLocals": false,
+        "noUnusedParameters": false,
+        "noFallthroughCasesInSwitch": true,
+        "noUncheckedSideEffectImports": true,
+        "paths": {
+            "@metheus/common/*": ["../common/*"],
+            "@metheus/common": ["../common"],
+            "@/*": ["./src/*"],
+            "@": ["./src"],
+            "~/*": ["./src/*"],
+            "~": ["./src"],
+            "@@/*": ["./*"],
+            "@@": ["./"],
+            "~~/*": ["./*"],
+            "~~": ["./"]
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: Двойные субтитры для изучения английского в Netflix и YouTube"
+  },
+  "extensionDescription": {
+    "message": "Учи английский с двойными субтитрами в Netflix и YouTube. Нажми на слово, узнай значение и сохрани его. Бесплатно."
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "Загрузить субтитры"
+  },
+  "contextMenuMineSubtitle": {
+    "message": "Майнить субтитр"
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "Майнить текущий субтитр и сохранить его как карточку в Metheus. Если видео загружено без субтитров: начать/остановить запись аудио."
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "Майнить текущий субтитр. Если видео загружено без субтитров: начать/остановить запись аудио."
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "Выбрать дорожки субтитров для загрузки."
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "Сделать скриншот вручную, заменяя автоматически созданный при майнинге."
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "Вручную начать/остановить запись аудио (даже когда загружены субтитры)."
+  },
+  "shortcutExportCardDescription": {
+    "message": "Сохранить текущий субтитр как карточку в Metheus."
+  }
+}

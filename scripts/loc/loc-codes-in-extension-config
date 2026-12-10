@@ -1,0 +1,11 @@
+#!/bin/bash
+SCRIPTPATH="$(cd -- "$(dirname "$0")" >/dev/null 2>&1 ; pwd -P)"
+CONFIGPATH=$SCRIPTPATH/published-languages.json
+
+# Cada idioma publicado en extension.json debe tener su archivo en common/locales
+for code in $(jq -r '.[]' $CONFIGPATH); do
+    if [[ ! -f $SCRIPTPATH/../../common/locales/$code.json ]]; then
+        echo "$code in published-languages.json is missing common/locales/$code.json"
+        exit 1
+    fi
+done

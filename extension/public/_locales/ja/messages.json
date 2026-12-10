@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: 二重字幕で英語を学ぶ｜Netflix & YouTube"
+  },
+  "extensionDescription": {
+    "message": "NetflixとYouTubeの二重字幕で英語を学べます。単語をクリックして意味を見て、フラッシュカードとして保存。無料。"
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "現在の字幕をマイニングして Metheus にカードとして保存する。動画が字幕ファイルなしで同期されている場合、録音を開始/停止する。"
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "現在の字幕をマイニングする。動画が字幕ファイルなしで同期されている場合、録音を開始/停止する。"
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "ロードする字幕ファイルを選択する。"
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "手動でスクリーンショットを撮影しマイニング時に自動的に撮影されたものを上書きする。"
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "字幕がロードされていても手動で録音を開始/終了する。"
+  },
+  "contextMenuMineSubtitle": {
+    "message": "字幕をマイニングする"
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "字幕ファイルをロードする"
+  },
+  "shortcutExportCardDescription": {
+    "message": "現在の字幕を Metheus にカードとして保存する。"
+  }
+}

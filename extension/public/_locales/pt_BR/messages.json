@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: Legendas duplas para aprender inglês com Netflix e YouTube"
+  },
+  "extensionDescription": {
+    "message": "Aprenda inglês com legendas duplas na Netflix e no YouTube. Clique em qualquer palavra, veja o significado e salve. Grátis."
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "Minere a legenda atual. Quando o vídeo está sincronizado sem arquivo de legenda, inicia/pára a gravação de áudio."
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "Minere a legenda atual e salve-a como card no Metheus."
+  },
+  "shortcutExportCardDescription": {
+    "message": "Salve a legenda atual como card no Metheus."
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "Capture manualmente uma screenshot."
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "Inicie/pare manualmente a gravação de áudio."
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "Selecione as faixas de legenda para carregar."
+  },
+  "contextMenuMineSubtitle": {
+    "message": "Minere legenda"
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "Carregar legendas"
+  }
+}

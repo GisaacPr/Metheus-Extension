@@ -1,0 +1,13 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "workspaces": {
+    ".": { "entry": ["scripts/**/*.{js,mjs,ts}"], "project": ["scripts/**/*.{js,mjs,ts}"] },
+    "extension": {
+      "entry": ["src/entrypoints/**/*.{ts,tsx,html}", "src/**/*.test.{ts,tsx}", "src/shims/*.ts", "wxt.config.ts"],
+      "project": ["src/**/*.{ts,tsx}", "../common/**/*.{ts,tsx}"],
+      "paths": { "@metheus/common/*": ["../common/*"], "@metheus/common": ["../common"], "@/*": ["./src/*"] },
+      "ignoreUnresolved": ["#imports"]
+    },
+    "common": { "entry": ["**/*.test.{ts,tsx}", "__mocks__/**"], "project": [] }
+  }
+}

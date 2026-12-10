@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: Double sous-titres pour apprendre l'anglais, Netflix & YouTube"
+  },
+  "extensionDescription": {
+    "message": "Apprends l'anglais avec des sous-titres doubles sur Netflix et YouTube. Clique sur un mot, vois son sens et sauvegarde-le. Gratuit."
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "Extraire le sous-titre actuel. Lorsque la vidéo est synchronisée sans fichier de sous-titres, démarre/arrête l’enregistrement audio."
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "Extraire le sous-titre actuel et l’enregistrer comme carte dans Metheus. Lorsque la vidéo est synchronisée sans fichier de sous-titres, démarre/arrête l’enregistrement audio."
+  },
+  "shortcutExportCardDescription": {
+    "message": "Enregistrer le sous-titre actuel comme carte dans Metheus."
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "Prendre une capture d’écran manuellement, en remplaçant celle prise automatiquement lors du minage."
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "Démarrer/arrêter manuellement l’enregistrement audio, même lorsqu’un fichier de sous-titres est chargé."
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "Sélectionner les pistes de sous-titres à charger."
+  },
+  "contextMenuMineSubtitle": {
+    "message": "Miner sous-titre"
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "Charger des sous-titres"
+  }
+}

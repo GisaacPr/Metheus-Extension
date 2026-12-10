@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: Doppelte Untertitel zum Englischlernen mit Netflix & YouTube"
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "Aktuellen Untertitel extrahieren und als Karte in Metheus speichern. Ohne Untertiteldatei: Audioaufnahme starten/stoppen."
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "Aktuellen Untertitel extrahieren. Audiorecorder starten / stoppen"
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "Untertitelspuren auswählen"
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "Manuellen Screenshot erstellen - dieser überschreibt den automatisierten Screenshot"
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "Audiorecorder manuell starten / stoppen"
+  },
+  "extensionDescription": {
+    "message": "Lerne Englisch mit doppelten Untertiteln auf Netflix und YouTube. Klick auf ein Wort, sieh die Bedeutung und speichere es. Gratis."
+  },
+  "shortcutExportCardDescription": {
+    "message": "Aktuellen Untertitel als Karte in Metheus speichern."
+  },
+  "contextMenuMineSubtitle": {
+    "message": "Mine Subtitle"
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "Load Subtitles"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: 双语字幕学英语，支持 Netflix 和 YouTube"
+  },
+  "extensionDescription": {
+    "message": "用 Netflix 和 YouTube 的双语字幕学英语。点击任意单词查看释义并保存为词卡。免费。"
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "挖掘当前字幕。当视频同步时没有字幕文件，开始/停止录音。"
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "挖掘当前字幕并作为卡片保存到 Metheus。"
+  },
+  "shortcutExportCardDescription": {
+    "message": "将当前字幕作为卡片保存到 Metheus。"
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "手动截图。"
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "手动开始/停止录音。"
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "选择要加载的字幕轨道。"
+  },
+  "contextMenuMineSubtitle": {
+    "message": "挖掘字幕"
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "加载字幕"
+  }
+}

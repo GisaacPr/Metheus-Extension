@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: Podwójne napisy do nauki angielskiego z Netflix i YouTube"
+  },
+  "extensionDescription": {
+    "message": "Ucz się angielskiego z podwójnymi napisami w Netflix i YouTube. Kliknij słowo, poznaj znaczenie i zapisz je. Za darmo."
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "Mine current subtitle. When video is synced without a subtitle file, starts/stops recording audio."
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "Mine current subtitle and save it as a card in Metheus. When video is synced without a subtitle file, starts/stops recording audio."
+  },
+  "shortcutExportCardDescription": {
+    "message": "Save the current subtitle as a card in Metheus."
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "Manually take screenshot, overriding the one that is automatically taken when mining."
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "Manually start/stop audio recording, even when subtitles are loaded."
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "Select subtitle tracks to load."
+  },
+  "contextMenuMineSubtitle": {
+    "message": "Mine Subtitle"
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "Load Subtitles"
+  }
+}

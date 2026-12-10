@@ -1,0 +1,17 @@
+#!/bin/bash
+SCRIPTPATH="$(cd -- "$(dirname "$0")" >/dev/null 2>&1 ; pwd -P)"
+CONFIGPATH=$SCRIPTPATH/published-languages.json
+
+paths() {
+    jq 'paths(scalars) | join(".")' $1 | sort
+}
+
+# Solo se comparan los idiomas publicados en published-languages.json
+for code in $(jq -r '.[]' $CONFIGPATH); do
+    file=$code.json
+    diff <(paths $SCRIPTPATH/../../common/locales/en.json) <(paths $SCRIPTPATH/../../common/locales/$file)
+    if [[ $? -ne 0 ]]; then
+        echo "^^^^ $file has mismatching loc keys ^^^^"
+        exit 1
+    fi
+done

@@ -1,0 +1,32 @@
+{
+  "extensionName": {
+    "message": "Metheus: Doppi sottotitoli per imparare l'inglese con Netflix e YouTube"
+  },
+  "extensionDescription": {
+    "message": "Impara l'inglese con i doppi sottotitoli su Netflix e YouTube. Tocca una parola, scopri il significato e salvala. Gratis."
+  },
+  "shortcutMineSubtitleDescription": {
+    "message": "Cattura il sottotitolo corrente. Quando il video è sincronizzato senza file sottotitoli, avvia/ferma la registrazione audio."
+  },
+  "shortcutMineSubtitleAndOpenDialogDescription": {
+    "message": "Cattura il sottotitolo corrente e salvalo come carta in Metheus."
+  },
+  "shortcutExportCardDescription": {
+    "message": "Salva il sottotitolo corrente come carta in Metheus."
+  },
+  "shortcutTakeScreenshotDescription": {
+    "message": "Cattura manualmente uno screenshot."
+  },
+  "shortcutToggleRecordingDescription": {
+    "message": "Avvia/ferma manualmente la registrazione audio."
+  },
+  "shortcutSelectSubtitleTrackDescription": {
+    "message": "Seleziona le tracce sottotitoli da caricare."
+  },
+  "contextMenuMineSubtitle": {
+    "message": "Cattura sottotitolo"
+  },
+  "contextMenuLoadSubtitles": {
+    "message": "Carica sottotitoli"
+  }
+}
